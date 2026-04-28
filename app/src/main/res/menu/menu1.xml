@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item android:title="선그리기"
+        android:id="@+id/line"/>
+
+    <item android:title="원그리기"
+        android:id="@+id/circle"/>
+
+    <item android:title="사각형그리기"
+        android:id="@+id/rectangles"/>
+    <item android:title="색상변경 >>" >
+        <menu >
+            <item android:title="빨강"
+                android:id="@+id/red"/>
+            <item android:title="파랑"
+                android:id="@+id/blue"/>
+            <item android:title="노랑"
+                android:id="@+id/yellow"/>
+        </menu>
+    </item>
+    <item android:title="스트로크 >>" >
+        <menu >
+            <item android:title="선"
+                android:id="@+id/stroke"/>
+            <item android:title="채우기"
+                android:id="@+id/fill"/>
+        </menu>
+    </item>
+</menu>
